@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "700591568171",
+    "project_id": "community-volunteer-platform",
+    "storage_bucket": "community-volunteer-platform.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700591568171:android:7112fb137c57df6556416e",
+        "android_client_info": {
+          "package_name": "com.khanyilea13.CommunityVolunteerPlatform"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "700591568171-ofdkuucabj09i0abuto6o8aca3oev4ju.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.khanyilea13.CommunityVolunteerPlatform",
+            "certificate_hash": "e5a5b82c375133b7c348bd18592fd5a6fa149529"
+          }
+        },
+        {
+          "client_id": "700591568171-r94de8o3hlqt75t4hcfthptiqbo6o1s5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.khanyilea13.CommunityVolunteerPlatform",
+            "certificate_hash": "4b72293a9413ead9484eb0c2bbfe32b29a2a358e"
+          }
+        },
+        {
+          "client_id": "700591568171-d4oeimb6koaci01g0gq7qo4rn6m9slg1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNqH2DU4Uy0j4CkSDCATfPRB_wwSJyMAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "700591568171-d4oeimb6koaci01g0gq7qo4rn6m9slg1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
